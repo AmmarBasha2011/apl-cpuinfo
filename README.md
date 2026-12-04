@@ -24,7 +24,7 @@ pip install py-cpuinfo
 
 ## الكلمات اللي بتضيفها
 
-**59 عنصراً عربياً** (الدوال: 55، الثوابت: 4).
+**58 عنصراً عربياً** (الدوال: 54، الثوابت: 4).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -82,7 +82,6 @@ pip install py-cpuinfo
 | `معالج_معلومات_كبوينفو_تراك_هيدير` | `cpuinfo.cpuinfo.Trace.header` | دالة |
 | `معالج_معلومات_كبوينفو_جلب_كبو_معلومات` | `cpuinfo.cpuinfo.get_cpu_info` | دالة |
 | `معالج_معلومات_كبوينفو_جلب_كبو_معلومات_جسون` | `cpuinfo.cpuinfo.get_cpu_info_json` | دالة |
-| `معالج_معلومات_كبوينفو_مين` | `cpuinfo.cpuinfo.main` | دالة |
 | `معالج_معلومات_CAN_CALL_CPUID_IN_سوبروسيس` | `cpuinfo.CAN_CALL_CPUID_IN_SUBPROCESS` | ثابت |
 | `معالج_معلومات_كبوينفو_CAN_CALL_CPUID_IN_سوبروسيس` | `cpuinfo.cpuinfo.CAN_CALL_CPUID_IN_SUBPROCESS` | ثابت |
 | `معالج_معلومات_كبوينفو_فيرسيون_نص` | `cpuinfo.CPUINFO_VERSION_STRING` | ثابت |
