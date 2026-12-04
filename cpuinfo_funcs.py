@@ -63,7 +63,6 @@ CPUINFO_FUNCS = {
     "معالج_معلومات_كبوينفو_تراك_هيدير": "cpuinfo.cpuinfo.Trace.header",
     "معالج_معلومات_كبوينفو_جلب_كبو_معلومات": "cpuinfo.cpuinfo.get_cpu_info",
     "معالج_معلومات_كبوينفو_جلب_كبو_معلومات_جسون": "cpuinfo.cpuinfo.get_cpu_info_json",
-    "معالج_معلومات_كبوينفو_مين": "cpuinfo.cpuinfo.main",
 }
 
 CPUINFO_CONSTS = {
